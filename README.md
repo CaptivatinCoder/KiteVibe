@@ -51,11 +51,12 @@ Then just open `index.html` in your browser.
 - **Progressive Difficulty**: More kites spawn as time progresses
 - **Tree Collision**: Touch a tree and your kite gets stuck!
 
-## License
+## 📄 License
 Free to use for learning/educational stuff.
 
 ## 👨‍💻 Author
 Built by CaptivatinCoder
 
 Enjoy flying kites! 🪁✨
+
 Happy Uttrayan! 🪁
