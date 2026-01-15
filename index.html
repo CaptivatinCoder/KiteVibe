@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kite Flying Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <h1 class="main-title" id="mainTitle">Happy Uttrayan <br>2026</h1>
+        <div class="stats" id="statsBox" style="display: none;">
+            <p>Kites Cut: <span id="score">0</span></p>
+            <p>Time: <span id="time">0</span>s</p>
+        </div>
+        <button id="instructionsBtn" class="instructions-btn">Instructions</button>
+        <button id="playAgainBtn" class="play-again-btn">Start Game</button>
+        <div id="instructionsModal" class="instructions-modal">
+            <div class="instructions-content">
+                <h2>Kite Flying Game</h2>
+                <p>Move your mouse to control your kite</p>
+                <p><strong>Hold Left Click</strong> to cut other kites' threads</p>
+                <p>If your thread touches another without clicking, your kite gets cut!</p>
+                <p>Watch out for the Trees & wind! If you get blown away, you'll lose!</p>
+                <button id="closeInstructions" class="close-btn">Close</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
+
